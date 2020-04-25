@@ -7,6 +7,7 @@ The graph below shows the amount of time for one call of the broadword implement
 
 [[images/benchmark-find-unmatched-closed-parenthesis.png]]
 
+Raw benchmarking data for the graph above follows.
 
 | Run Length | Broadword | Bit at a time |
 |-----------:|----------:|--------------:|
