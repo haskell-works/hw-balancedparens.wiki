@@ -1,4 +1,8 @@
-The library provides a broadword implementation of the [`findUnmatchedCloseFar`](https://hackage.haskell.org/package/hw-balancedparens-0.4.0.0/docs/HaskellWorks-Data-BalancedParens-Broadword-Word64.html) function as well as a reference implementation.  The reference implementation is faster for scanning up to 15 bits.  The broadword implementation is substantially faster for longer bit scans.
+The library provides a broadword implementation of the [`findUnmatchedCloseFar`](https://hackage.haskell.org/package/hw-balancedparens-0.4.0.0/docs/HaskellWorks-Data-BalancedParens-Broadword-Word64.html) function as well as a reference implementation.
+
+The reference implementation is faster for scanning up to 15 bits.  The broadword implementation doesn't scan at all so it has the same performance regardless of input.  If the reference implementation were to scan for more than 15 bits, then the broadword implementation would be faster.
+
+The graph below shows the amount of time for one call of the broadword implementation (orange) and reference implementation (gray)
 
 
 [[images/benchmark-find-unmatched-closed-parenthesis.png]]
