@@ -1,3 +1,7 @@
+
+[[benchmark-find-unmatched-closed-parenthesis.png]]
+
+
 | Run Length | Broadword | Bit at a time |
 |-----------:|----------:|--------------:|
 | 0          |     52.15 |         3.672 |
