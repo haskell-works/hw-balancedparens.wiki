@@ -1,5 +1,5 @@
 
-[[benchmark-find-unmatched-closed-parenthesis.png]]
+[[images/benchmark-find-unmatched-closed-parenthesis.png]]
 
 
 | Run Length | Broadword | Bit at a time |
